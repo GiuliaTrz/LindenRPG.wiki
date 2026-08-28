@@ -1,6 +1,7 @@
-LindenRPG
+*LindenRPG*
 
-Indice
+**Indice**
+
 1. [Funzionalità implementate](https://github.com/GiuliaTrz/LindenRPG/wiki/LindenRPG-Wiki#1-funzionalit%C3%A0-implementate)
 2. [Responsabilità individuate](https://github.com/GiuliaTrz/LindenRPG/wiki/LindenRPG-Wiki#2-responsabilit%C3%A0-individuate)
 3. [Classi ed interfacce sviluppate](https://github.com/GiuliaTrz/LindenRPG/wiki/LindenRPG-Wiki#3-classi-ed-interfacce-sviluppate)
